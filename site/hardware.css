@@ -1,0 +1,31 @@
+@import url("style.css");
+
+body {max-width:1200px;width:90%;margin:0 auto;padding-bottom:40px}
+.home {display:flex;align-items:center;gap:12px;color:var(--mint);padding:22px 0;border-bottom:1px solid var(--line);font-size:14px}
+.home img {width:32px}
+h1 {font-size:clamp(30px,4vw,56px);letter-spacing:-.04em;padding:0;margin:36px 0 18px}
+h2 {font-size:28px;letter-spacing:-.02em}
+p,footer {color:var(--muted);margin:14px 0 30px}
+section,header,.studies {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+header {font:13px Consolas,monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--mint);padding:14px 0}
+article {margin-bottom:26px}
+article span {font:14px Consolas,monospace;color:var(--mint);margin-right:14px}
+article strong {font-size:21px;font-weight:500}
+article small,p small {display:block;color:var(--muted);font:15px/1.6 "Segoe UI",sans-serif;letter-spacing:0;text-transform:none}
+h2 small {float:right;margin-top:6px}
+main img {display:block;width:100%;margin-bottom:14px}
+main a img {cursor:zoom-in}
+main a:hover img {outline:1px solid var(--mint)}
+summary {padding:18px 0;border-top:1px solid var(--line)}
+nav {height:auto;justify-content:flex-start;flex-wrap:wrap;gap:8px;padding:18px 0}
+button {border:1px solid var(--line);min-width:0}
+canvas {display:block;width:100%;height:min(67vh,85vw);background:radial-gradient(#38434c,#1c2126);touch-action:none;cursor:grab}
+canvas:active {cursor:grabbing}
+footer {flex-wrap:wrap;margin:0;padding:18px 0}
+input {width:110px;vertical-align:middle;accent-color:var(--mint)}
+@media(max-width:640px){
+  .studies {grid-template-columns:1fr;gap:0}
+  section,header {gap:8px}
+  h2 small {font-size:12px}
+  footer {gap:12px}
+}
