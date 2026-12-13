@@ -1,0 +1,7 @@
+#include "../boards/angrymiao/hatsu/hatsu.keymap"
+
+/ {
+    chosen {
+        zephyr,settings-partition = &receiver_settings;
+    };
+};

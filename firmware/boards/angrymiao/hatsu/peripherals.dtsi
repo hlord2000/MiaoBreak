@@ -1,0 +1,45 @@
+&pinctrl {
+    hatsu_spi: hatsu_spi {
+        group1 { psels = <NRF_PSEL(SPIM_SCK, 0, 20)>, <NRF_PSEL(SPIM_MOSI, 0, 24)>,
+                         <NRF_PSEL(SPIM_MISO, 0, 23)>; };
+    };
+    hatsu_spi_sleep: hatsu_spi_sleep {
+        group1 { psels = <NRF_PSEL(SPIM_SCK, 0, 20)>, <NRF_PSEL(SPIM_MOSI, 0, 24)>,
+                         <NRF_PSEL(SPIM_MISO, 0, 23)>; low-power-enable; };
+    };
+    hatsu_i2c: hatsu_i2c {
+        group1 { psels = <NRF_PSEL(TWIM_SCL, 0, 11)>, <NRF_PSEL(TWIM_SDA, 0, 12)>; };
+    };
+    hatsu_i2c_sleep: hatsu_i2c_sleep {
+        group1 { psels = <NRF_PSEL(TWIM_SCL, 0, 11)>, <NRF_PSEL(TWIM_SDA, 0, 12)>;
+                 low-power-enable; };
+    };
+};
+
+&i2c1 {
+    status = "okay";
+    compatible = "nordic,nrf-twim";
+    pinctrl-0 = <&hatsu_i2c>;
+    pinctrl-1 = <&hatsu_i2c_sleep>;
+    pinctrl-names = "default", "sleep";
+    clock-frequency = <I2C_BITRATE_STANDARD>;
+    gauge: gauge@62 {
+        compatible = "cellwise,cw2015";
+        reg = <0x62>;
+    };
+};
+
+&spi0 {
+    compatible = "nordic,nrf-spim";
+    status = "okay";
+    pinctrl-0 = <&hatsu_spi>;
+    pinctrl-1 = <&hatsu_spi_sleep>;
+    pinctrl-names = "default", "sleep";
+    cs-gpios = <&gpio1 3 GPIO_ACTIVE_LOW>;
+    lights: leds@0 {
+        compatible = "awinic,aw20216s";
+        reg = <0>;
+        en-gpios = <&gpio1 8 GPIO_ACTIVE_HIGH>;
+        spi-max-frequency = <1000000>;
+    };
+};

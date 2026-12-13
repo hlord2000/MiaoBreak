@@ -1,0 +1,7 @@
+description: AM Hatsu AW20216S LED controller
+compatible: "awinic,aw20216s"
+include: spi-device.yaml
+properties:
+  en-gpios:
+    type: phandle-array
+    required: true

@@ -1,0 +1,19 @@
+if BOARD_HATSU_LEFT || BOARD_HATSU_RIGHT
+
+config ZMK_PM_DEVICE_SUSPEND_RESUME
+    default y
+
+config ZMK_SPLIT
+    default y
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y if BOARD_HATSU_LEFT
+
+config BT_CTLR
+    default BT
+
+config ZMK_KEYBOARD_NAME
+    default "Hatsu Left" if BOARD_HATSU_LEFT
+    default "Hatsu Right" if BOARD_HATSU_RIGHT
+
+endif

@@ -1,0 +1,2 @@
+#define HATSU_EXPERT
+#include "enhanced.keymap"

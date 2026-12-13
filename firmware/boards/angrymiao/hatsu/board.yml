@@ -1,0 +1,9 @@
+boards:
+  - name: hatsu_left
+    vendor: others
+    socs:
+      - name: nrf52840
+  - name: hatsu_right
+    vendor: others
+    socs:
+      - name: nrf52840

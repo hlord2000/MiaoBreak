@@ -1,0 +1,6 @@
+description: Hatsu momentary Fn or latching Fn Switch
+compatible: "angrymiao,hatsu-fn"
+include: zero_param.yaml
+properties:
+  latch:
+    type: boolean

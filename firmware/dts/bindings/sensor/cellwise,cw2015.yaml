@@ -1,0 +1,3 @@
+description: CW2015 fuel gauge (read-only state of charge)
+compatible: "cellwise,cw2015"
+include: i2c-device.yaml

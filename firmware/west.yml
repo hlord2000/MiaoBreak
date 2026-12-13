@@ -1,0 +1,53 @@
+# Exact dependency set for both Hatsu builds. No floating Zephyr imports.
+manifest:
+  self:
+    path: miaobreak
+  projects:
+    - name: zmk
+      url: https://github.com/zmkfirmware/zmk
+      revision: 603bc3c75759ae59ead26d7e772f91157833a2e8
+      west-commands: app/scripts/west-commands.yml
+    - name: zephyr
+      url: https://github.com/zmkfirmware/zephyr
+      revision: 10ba6d0cb38bc3d258775d27982f707599320085
+      west-commands: scripts/west-commands.yml
+    - name: cmsis
+      url: https://github.com/zephyrproject-rtos/cmsis
+      revision: d1b8b20b6278615b00e136374540eb1c00dcabe7
+      path: modules/hal/cmsis
+    - name: cmsis_6
+      url: https://github.com/zephyrproject-rtos/CMSIS_6
+      revision: 783317a3072554acbac86cca2ff24928cbf98d30
+      path: modules/lib/cmsis_6
+    - name: hal_nordic
+      url: https://github.com/zephyrproject-rtos/hal_nordic
+      revision: 37ca068d7b013fb65a2acc9306bffa48a3e72839
+      path: modules/hal/nordic
+    - name: lvgl
+      url: https://github.com/zmkfirmware/lvgl
+      revision: f1db87ee98f1810328a8419572fa42a3b5f352ae
+      path: modules/lib/gui/lvgl
+    - name: mbedtls
+      url: https://github.com/zephyrproject-rtos/mbedtls
+      revision: 4952e1328529ee549d412b498ea71c54f30aa3b1
+      path: modules/crypto/mbedtls
+    - name: segger
+      url: https://github.com/zephyrproject-rtos/segger
+      revision: cf56b1d9c80f81a26e2ac5727c9cf177116a4692
+      path: modules/debug/segger
+    - name: tinycrypt
+      url: https://github.com/zephyrproject-rtos/tinycrypt
+      revision: 1012a3ebee18c15ede5efc8332ee2fc37817670f
+      path: modules/crypto/tinycrypt
+    - name: zcbor
+      url: https://github.com/zephyrproject-rtos/zcbor
+      revision: 9b07780aca6fb21f82a241ba386ad9b379809337
+      path: modules/lib/zcbor
+    - name: zmk-studio-messages
+      url: https://github.com/zmkfirmware/zmk-studio-messages
+      revision: 6cb4c283e76209d59c45fbcb218800cd19e9339d
+      path: modules/msgs/zmk-studio-messages
+    - name: nanopb
+      url: https://github.com/zephyrproject-rtos/nanopb
+      revision: 7307ce399b81ddcb3c3a5dc862c52d4754328d38
+      path: modules/lib/nanopb

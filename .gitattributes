@@ -1,0 +1,5 @@
+*.hex text eol=lf
+*.sh text eol=lf
+*.patch text eol=lf whitespace=-blank-at-eol
+firmware/** text=auto eol=lf
+*.uf2 binary -text -eol

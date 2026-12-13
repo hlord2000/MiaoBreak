@@ -1,0 +1,3 @@
+#define HATSU_CENTRAL
+#define HATSU_PLUS
+#include "../boards/angrymiao/hatsu/hatsu.keymap"

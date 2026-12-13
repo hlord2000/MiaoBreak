@@ -1,0 +1,45 @@
+/dts-v1/;
+#include <nordic/nrf52840_qiaa.dtsi>
+#include <common/nordic/nrf52840_uf2_boot_mode.dtsi>
+#include "matrix.dtsi"
+#include "peripherals.dtsi"
+
+/ {
+    chosen {
+        zephyr,code-partition = &code_partition;
+        zephyr,sram = &sram0;
+        zephyr,flash = &flash0;
+        zephyr,settings-partition = &direct_settings;
+        zmk,physical-layout = &layout;
+        zmk,kscan = &kscan0;
+        zmk,battery = &gauge;
+    };
+
+    kscan0: kscan {
+        compatible = "zmk,kscan-gpio-matrix";
+        diode-direction = "row2col";
+        wakeup-source;
+    };
+};
+
+&gpio0 { status = "okay"; };
+&gpio1 { status = "okay"; };
+&gpiote { status = "okay"; };
+zephyr_udc0: &usbd { status = "okay"; };
+
+&flash0 {
+    partitions {
+        compatible = "fixed-partitions";
+        #address-cells = <1>;
+        #size-cells = <1>;
+        sd_partition: partition@0 { reg = <0 0x1000>; };
+        code_partition: partition@1000 { reg = <0x1000 0xd3000>; };
+        // The original build used eight 4 KiB sectors. Preserve those and
+        // keep both modern banks fully inside the bootloader readback range.
+        legacy_settings: partition@d4000 { reg = <0xd4000 0x8000>; read-only; };
+        direct_settings: partition@dc000 { reg = <0xdc000 0x7000>; };
+        receiver_settings: partition@e3000 { reg = <0xe3000 0x7000>; };
+        reserved_tail: partition@ea000 { reg = <0xea000 0xa000>; read-only; };
+        boot_partition: partition@f4000 { reg = <0xf4000 0xc000>; };
+    };
+};

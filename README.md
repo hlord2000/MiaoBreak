@@ -1,4 +1,21 @@
 # MiaoBreak - ZMK Firmware on Angry Miao Keyboards
+
+> **Hatsu owners with ZMK already installed** — The flashing guide below is an archived, destructive factory conversion. The programmer scripts erase the controller. The original root-level `hatsu_left.uf2` clears Bluetooth bonds on every boot. Keep it off repaired keyboards.
+
+## Hatsu v1.0
+
+[Direct Enhanced release and recovery guide](firmware/releases/v1.0/README.md) | [Verified firmware pair](firmware/releases/v1.0/)
+
+This release is for the 52-key Hatsu running ZMK with the Angry Miao UF2 bootloader. The left handles USB, Bluetooth hosts and Studio. The right uses the wireless split link. Run `python -B firmware/releases/v1.0/check.py` from the repository root to verify both images before use.
+
+## Development and hardware notes
+
+- [Verified pairing repair and modern development builds](firmware/README.md)
+- [Stock key assignments, source evidence and hardware checklist](docs/stock-hatsu.md)
+- [Firmware code review](docs/firmware-review.md) and [bootloader and tooling review](docs/tooling-review.md)
+
+## Archived factory conversion
+
 <p align="center">
   <img src="img/miaobreak.jpg" alt="centered image" />
 </p>

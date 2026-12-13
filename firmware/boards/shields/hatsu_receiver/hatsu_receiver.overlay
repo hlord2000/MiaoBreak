@@ -1,0 +1,16 @@
+#include "../../angrymiao/hatsu/matrix.dtsi"
+
+/ {
+    chosen {
+        /delete-property/ zmk,battery;
+        zmk,kscan = &mock_kscan;
+        zmk,physical-layout = &layout;
+    };
+
+    mock_kscan: mock_kscan {
+        compatible = "zmk,kscan-mock";
+        columns = <0>;
+        rows = <0>;
+        events = <0>;
+    };
+};
