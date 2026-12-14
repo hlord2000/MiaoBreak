@@ -1,8 +1,31 @@
-# MiaoBreak - ZMK Firmware on Angry Miao Keyboards
+# MiaoBreak — Outdated / Archived Repository
 
-> **Looking for the latest Hatsu work?** Visit [Arlandw/MiaoBreak](https://github.com/Arlandw/MiaoBreak) for the interactive keymap, firmware downloads and ongoing development.
+> [!CAUTION]
+> **Do NOT use the firmware files, scripts, or flashing guide in this repository.**
+>
+> This repository (`hlord2000/MiaoBreak`) is outdated and no longer maintained for active Hatsu ZMK installs:
+> - The root-level `hatsu_left.uf2` here **clears Bluetooth bonds on every boot**.
+> - The `flashing/` scripts erase the controller.
+> - The `v1.0` firmware and guide below have been superseded.
+>
+> **Use the active MiaoBreak website and repository instead:**
+> - **Website (start here):** **[https://www.miaobreak.com](https://www.miaobreak.com)**
+> - **Active GitHub & Latest Releases:** **[https://github.com/Arlandw/MiaoBreak](https://github.com/Arlandw/MiaoBreak)**
 
-> **Hatsu owners with ZMK already installed** — The flashing guide below is an archived, destructive factory conversion. The programmer scripts erase the controller. The original root-level `hatsu_left.uf2` clears Bluetooth bonds on every boot. Keep it off repaired keyboards.
+## Go to the current MiaoBreak project
+
+| What you need | Where to go |
+| --- | --- |
+| **Main page & overview** | **[www.miaobreak.com](https://www.miaobreak.com)** |
+| **First-time ZMK install guide** (stock Hatsu conversion) | **[www.miaobreak.com/docs/install-guide.html](https://www.miaobreak.com/docs/install-guide.html)** |
+| **Latest ZMK firmware & Hatsu Companion** | **[www.miaobreak.com/#firmware](https://www.miaobreak.com/#firmware)** · **[Arlandw/MiaoBreak Releases](https://github.com/Arlandw/MiaoBreak/releases)** |
+| **Interactive 52-key layout & Dot shortcuts** | **[www.miaobreak.com/#keymap](https://www.miaobreak.com/#keymap)** |
+| **Source code & ongoing development** | **[github.com/Arlandw/MiaoBreak](https://github.com/Arlandw/MiaoBreak)** |
+
+---
+
+<details>
+<summary><strong>Archived original README (outdated — kept for historical reference only; do not use for installs)</strong></summary>
 
 ## Hatsu v1.0
 
@@ -139,3 +162,5 @@ Flash the left by copying the left.uf2 to the AM_HATSU drive. Do not connect its
 Connect the right half's battery.
 
 With the left still connected via USB, plug in its battery. Both halves should successfully pair and bond.
+
+</details>
